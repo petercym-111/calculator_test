@@ -4,8 +4,6 @@
 
 Create a simple Python calculator with exactly two operations: multiplication and division.
 
-Work only inside `calculator_demo/`. Do not modify the AI Context Manager backend or its root `agents.md`.
-
 ## User Prompt to Preserve
 
 The original user prompt for this task is:
